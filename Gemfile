@@ -39,7 +39,7 @@ gem "aws-sdk-s3", require: false
 gem "rack-cors"
 
 # json 3 drops the quirks_mode option that ActiveSupport 8.0 still passes to JSON.generate
-gem "json", "~> 3.1"
+gem "json", "~> 3.2"
 
 group :development, :test do
   # Loads .env locally; production reads Render's environment variables
